@@ -1,0 +1,417 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Birthday Surprise</title>
+
+    <link rel="stylesheet" href="style.css?v=20261202-2">
+</head>
+
+<body>
+
+<audio id="birthdayMusic" preload="auto">
+    <source src="music/BirthdaySong.mp3" type="audio/mpeg">
+</audio>
+
+<!-- MAGICAL STAR BACKGROUND -->
+
+<div class="global-stars">
+
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>⋆</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>⋆</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+
+    <span>⋆</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>⋆</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>⋆</span>
+    <span>✧</span>
+    <span>✦</span>
+
+    <span>✧</span>
+    <span>⋆</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>⋆</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>⋆</span>
+    <span>✧</span>
+
+</div>
+<main class="screen" id="firstScreen">
+
+    <div class="gift-card">
+
+        <div class="gift-icon">🎁</div>
+
+        <p class="small-text">
+            A SURPRISE FOR YOU
+        </p>
+
+        <h1>MUTHU GAYATHRI💖</h1>
+
+        <p class="sub-text">
+            This is for you Pandiii 💖
+        </p>
+
+    </div>
+
+    <button id="unwrapBtn">
+        Unwrap It ✨
+    </button>
+
+    <p class="sound-text">
+        🔊 Sound on for the full magic
+    </p>
+
+</main>
+
+
+<!-- A LITTLE SURPRISE -->
+
+<div id="animationScreen" class="hidden">
+    <div class="surprise-stars" aria-hidden="true">
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+</div>
+
+    <div class="animation-content">
+
+        <div class="animation-gift">🎁</div>
+
+        <h2>A Little Surprise ✨</h2>
+
+        <p>
+            Something special is waiting for you 💖
+        </p>
+
+        <button id="animationNextBtn">
+            Next ➡️
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- INTERACTIVE BIRTHDAY GIFT -->
+
+<div id="interactiveScreen" class="hidden">
+
+    <iframe id="interactiveFrame" src="./interactive/dist/index.html"></iframe>
+
+</div>
+
+
+<!-- MEMORIES SCREEN -->
+
+<div id="memoriesScreen" class="hidden">
+
+    <div class="memories-content">
+
+        <p class="memories-small">
+            A COLLECTION OF SPECIAL MOMENTS
+        </p>
+
+        <h1>A Little World of Memories🦋</h1>
+
+        <p class="memories-description">
+            
+        </p>
+
+
+        <!-- PHOTO GALLERY -->
+
+        <section class="memory-section">
+
+            <h2 class="photo-heading">Little Moments of Magic 🌸</h2>
+
+            <div class="photo-gallery slideshow">
+
+    <button id="prevPhoto" class="slide-btn" type="button">
+        &#10094;
+    </button>
+
+    <div class="photo-card">
+        <img
+            id="slideshowImage"
+            src="media/photos/photo.jpg"
+            alt="Special Memory"
+        >
+    </div>
+
+    <button id="nextPhoto" class="slide-btn" type="button">
+        &#10095;
+    </button>
+
+</div>
+
+<p id="photoCounter">1 / 3</p>
+
+        </section>
+
+
+        
+<!-- VIDEO GALLERY -->
+
+<section class="memory-section">
+
+    <div class="video-heading">
+        <h2>🎬 Little Moments in Motion</h2>
+        <p>Some memories are too beautiful to stay still...</p>
+    </div>
+
+    <div class="video-slideshow">
+
+        <button id="prevVideo" class="video-slide-btn" type="button">
+            &#10094;
+        </button>
+
+        <div class="video-card">
+            <video id="memoryVideo" controls preload="metadata" playsinline>
+                <source src="media/videos/video1.mp4?v=20261202-2" type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </div>
+
+        <button id="nextVideo" class="video-slide-btn" type="button">
+            &#10095;
+        </button>
+
+    </div>
+
+    <p id="videoCounter">1 / 4</p>
+
+</section>
+
+<p class="memories-ending">
+    Some moments become memories.
+    Some memories stay forever. ✨
+</p>
+
+<button id="memoriesNextBtn">
+    Continue ➡️
+</button>
+</div>
+
+</div>
+
+
+
+<!-- MAKE A WISH SCREEN -->
+
+<div id="surpriseScreen" class="hidden">
+
+    <div id="wishConfetti"></div>
+
+    <div class="cake-screen">
+
+        <p class="cake-title">
+            Make a wish... ✨
+        </p>
+
+        <div class="cake">
+
+            <div class="candle">
+
+                <div class="flame">
+                    🔥
+                </div>
+
+            </div>
+
+            <div class="cake-top"></div>
+
+            <div class="cake-body">
+                🎂
+            </div>
+
+        </div>
+
+        <p class="cake-message">
+            Close your eyes and make a wish...💖
+        </p>
+
+        <button id="blowBtn">
+            Make a Wish ✨
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- HAPPY BIRTHDAY SCREEN -->
+
+<div id="birthdayScreen" class="hidden">
+
+    <div class="confetti-container">
+
+        <span>🎉</span>
+        <span>✨</span>
+        <span>🎊</span>
+        <span>✨</span>
+        <span>🎉</span>
+        <span>💫</span>
+        <span>🎊</span>
+        <span>✨</span>
+
+    </div>
+
+
+    <div class="balloons">
+
+        <div class="balloon balloon1">🎈</div>
+        <div class="balloon balloon2">🎈</div>
+        <div class="balloon balloon3">🎈</div>
+        <div class="balloon balloon4">🎈</div>
+
+    </div>
+
+
+    <div class="hearts">
+
+        <span>❤️</span>
+        <span>💖</span>
+        <span>💕</span>
+        <span>💗</span>
+        <span>❤️</span>
+
+    </div>
+
+
+    <div class="birthday-content">
+
+        <div class="confetti-title">
+            🎉 ✨ 🎊
+        </div>
+
+        <h2>HAPPY</h2>
+
+        <h3>BIRTHDAY!</h3>
+
+        <p>
+            Many more happy returns of the day Pandiii....💖
+        </p>
+
+        <div class="birthday-emoji">
+            🎂 🎈 🎁
+        </div>
+
+        <button id="openLetterBtn">
+            Open My Letter 💌
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- FINAL LETTER SCREEN -->
+
+<div id="letterScreen" class="hidden">
+
+<div class="stars" aria-hidden="true">
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+</div>
+
+<div class="floating-hearts" aria-hidden="true">
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+</div>
+
+
+    <div class="floating-hearts">
+
+        <span>💖</span>
+        <span>💕</span>
+        <span>❤️</span>
+        <span>💗</span>
+        <span>💖</span>
+        <span>💕</span>
+        <span>❤️</span>
+        <span>💗</span>
+
+    </div>
+
+
+    <div class="letter-content">
+
+        <div class="envelope">
+            💌
+        </div>
+
+        <p class="letter-small">
+            A LITTLE MESSAGE FOR YOU 💖
+        </p>
+
+        <h2>GAYUUUUUU...!💖</h2>
+
+        <p class="letter-text" id="typingText"></p>
+
+        <p class="letter-text" id="typingText2"></p>
+
+        <div class="letter-ending">
+            Happy Birthday! 🎂💖
+        </div>
+
+        <button id="closeGiftBtn">
+            Close Gift 💖
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="script.js?v=20261202-2"></script>
+
+</body>
+</html>
