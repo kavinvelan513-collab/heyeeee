@@ -3238,3 +3238,54 @@ body.video-playing #memoriesScreen::after {
     text-shadow:
         0 0 5px rgba(255, 255, 255, 0.7);
 }
+
+
+/* =====================================
+   MOBILE VIDEO SLIDESHOW IMPROVEMENT
+===================================== */
+
+@media (max-width: 600px) {
+
+    .video-slideshow {
+        position: relative;
+        width: 100%;
+        max-width: 100%;
+        gap: 0;
+        margin: 25px auto;
+    }
+
+    .video-slideshow > .video-card {
+        width: 100%;
+        max-width: 100%;
+        padding: 8px;
+        border-radius: 20px;
+    }
+
+    #memoryVideo {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: 520px;
+        aspect-ratio: auto;
+        object-fit: contain;
+        border-radius: 14px;
+    }
+
+    .video-slide-btn {
+        position: absolute;
+        top: 50%;
+        z-index: 5;
+        transform: translateY(-50%);
+        width: 34px;
+        height: 34px;
+        font-size: 18px;
+    }
+
+    #prevVideo {
+        left: -10px;
+    }
+
+    #nextVideo {
+        right: -10px;
+    }
+}
