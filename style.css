@@ -818,7 +818,7 @@ button:active {
 .candle {
     position: absolute;
     left: 50%;
-    top: 20px;
+    top: -15px;
     transform: translateX(-50%);
     font-size: 35px;
     z-index: 10;
