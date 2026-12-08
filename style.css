@@ -3309,3 +3309,10 @@ body.video-playing #memoriesScreen::after {
         margin-right: auto;
     }
 }
+
+/* FIX CAKE FLAME POSITION ON MOBILE */
+@media (max-width: 700px) {
+    #surpriseScreen .candle {
+        top: -5px;
+    }
+}
